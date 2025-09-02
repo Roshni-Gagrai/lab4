@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+	 table, td {
+  	border: 2px solid black;
+  	border-collapse: collapse;
+}
+	th {
+	background-color: #004080;
+	color: white;
+}
+	table {
+	background-color: #E2EAF4;
+}
+</style>
+</head>
+<body>
+
+    <table style="padding:15px;">
+        <form>
+            <tr>
+                <th>Personal Details</th>
+		<th></th>
+            </tr>
+ 
+                <tr><td>First Name:*</td><td><input type="text" required></td></tr>
+		<tr><td>Last Name:*</td><td><input type="text" required></td></tr>
+		<tr><td>Email:*</td><td><input type="email" required></td></tr>
+		<tr><td>Phone Number:</td><td><input type="tel" size="10"></td></tr>
+            
+	    <tr>
+		<th>Account Details</th>
+		<th></th>
+	    </tr>
+            
+		<tr><td>Username:*</td><td><input type="text" minlength="5" maxlength="15" required></td></tr>
+		<tr><td>Password:*</td><td><input type="password" minlength="8" required></tr>
+		<tr><td>Confirm Password:*</td><td><input type="password" required></td></tr>
+	
+	    <tr>
+		<th>Address</th>
+		<th></th>
+	    </tr>
+	    <tr>
+		<tr><td>Address line 1:*</td><td><textarea type="text" required></textarea></td></tr>
+		<tr><td>Address line 2:</td><td><textarea type="text"></textarea></td></tr>
+		<tr><td>City:*</td><td><input type="text" required></td></tr>
+		<tr><td>State:</td><td><select required>
+			<option value="select">Select State</option>
+			<option value="uttar pradesh">uttar pradesh</option>
+  			<option value="uttrakhand">uttrakhand</option>
+  			<option value="Punjab">Punjab</option>
+			  </select>
+		</td></tr>
+		<tr><td>ZIP code:*</td><td><input size="5" required></td></tr>
+	    </tr>
+	    <tr>
+		<th>Preferences</th>
+		<th></th>
+	    </tr>
+	    
+		<tr><td>Gender:*</td>
+		    <td><input type="radio" required>Male
+			<input type="radio" required>Female
+			<input type="radio" required>Other</td></tr>
+	    
+	    <tr>
+		<td>Subscribe to Newsletter</td><td><input type="checkbox"></td>
+	    </tr>
+	    <tr>
+		<td>Short Bio:</td><td><textarea maxlength="200">Tell us about yourself.. </textarea></td>
+	    </tr>
+	    <tr>
+		<td style="border:0;"><input type="checkbox" required>I agree to terms and conditions *</td>
+	    </tr>
+	     <tr>
+		<td style="border:0;"><iframe srcdoc="Welcome to our registration portal. By registering, you agree to the follwing terms and conditions: <ul><li>You must provide accurate and complete infromation.</li><li>Your password must be kept confidential.</li><li>We reserve the right to cancel accounts that violate our policies.</li><li>All data is processed according to our privacy policy.</li><li>Use the form responsibly.</li></ul>" title="Terms and Conditions"></iframe></td>
+	    </tr>
+	    <tr>
+		<td style="border:0;"><button type="submit">Register</button>
+		<button type="reset">Reset</button></td>
+	    </tr>
+        </form>
+    </table>
+</body>
+
+</html>
